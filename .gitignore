@@ -1,0 +1,36 @@
+# ===== Python envs =====
+.venv/
+venv/
+myenv/
+__pycache__/
+*.pyc
+
+# ===== Secrets =====
+.env
+
+# ===== Streamlit =====
+.streamlit/
+
+# ===== LangGraph / LangChain artifacts =====
+checkpoints/
+*.db
+*.sqlite
+*.bin
+faiss_index/
+chroma/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== OS =====
+.DS_Store
+Thumbs.
+
+# ===== SQLite runtime files =====
+*.db
+*.db-shm
+*.db-wal
+
+# ===== Logs =====
+*.log
+server_log.txt
